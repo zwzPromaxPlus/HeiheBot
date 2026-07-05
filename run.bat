@@ -1,0 +1,2 @@
+python HeiHeBot.py
+PAUSE

@@ -1,0 +1,24 @@
+{
+    "enable_debug": true,
+    "deepseek": {
+        "api_key": "sk-your-api-key-here",
+        "base_prompt": "你是一个贴吧老哥，回复简短有力..."
+    },
+    "commands": {
+        "maxLucky": 5
+    },
+    "base_param": {
+        "os_type": "web",
+        "app": "heybox",
+        "client_type": "web",
+        "version": "999.0.4",
+        "web_version": "2.5",
+        "x_client_type": "web",
+        "x_app": "heybox_website",
+        "heybox_id": "your-heybox-id",
+        "x_os_type": "Windows",
+        "device_info": "Chrome",
+        "device_id": "your-device-id"
+    },
+    "cookie": "your-cookie-here"
+}
